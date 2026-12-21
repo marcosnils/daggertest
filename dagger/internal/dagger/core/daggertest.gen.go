@@ -29,6 +29,12 @@ func (r *Daggertest) WithGraphQLQuery(q *querybuilder.Selection) *Daggertest {
 	}
 }
 
+// withLoadedID is the Daggertest that q, a query of the node whose
+// ID is id, selects, knowing that ID (Loaded).
+func (r *Daggertest) withLoadedID(q *querybuilder.Selection, id ID) *Daggertest {
+	return &Daggertest{query: q, id: &id}
+}
+
 // A unique identifier for this Daggertest.
 func (r *Daggertest) ID(ctx context.Context) (ID, error) {
 	if r.id != nil {

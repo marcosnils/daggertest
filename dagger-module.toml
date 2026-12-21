@@ -4,4 +4,4 @@ source = "dagger"
 disableDefaultFunctionCaching = true
 
 [runtime]
-  source = "go"
+source = "go"
